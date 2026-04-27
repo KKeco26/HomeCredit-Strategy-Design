@@ -1,0 +1,1474 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='最终特征表' inline='true' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='最终特征表' name='textscan.0zlja780cwg38s11yxofe0w6826f'>
+            <connection class='textscan' directory='E:/《互联网消费信贷用户准入策略与风险分层研究——基于规则引擎的授信决策模型》' filename='最终特征表.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0zlja780cwg38s11yxofe0w6826f' name='最终特征表.csv' table='[最终特征表#csv]' type='table'>
+          <columns character-set='GB18030' header='yes' locale='zh_CN' separator=','>
+            <column datatype='integer' name='SK_ID_CURR' ordinal='0' />
+            <column datatype='real' name='income' ordinal='1' />
+            <column datatype='string' name='income_level' ordinal='2' />
+            <column datatype='string' name='job_type' ordinal='3' />
+            <column datatype='real' name='credit_amount' ordinal='4' />
+            <column datatype='real' name='dti_ratio' ordinal='5' />
+            <column datatype='string' name='dti_level' ordinal='6' />
+            <column datatype='real' name='overdue_cnt' ordinal='7' />
+            <column datatype='integer' name='overdue_days' ordinal='8' />
+            <column datatype='string' name='credit_status' ordinal='9' />
+            <column datatype='integer' name='TARGET' ordinal='10' />
+            <column datatype='string' name='最终决策' ordinal='11' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;GB18030&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;zh_Hans_CN&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;¥&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;zh_CN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SK_ID_CURR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SK_ID_CURR]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>SK_ID_CURR</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[income]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>income</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[income_level]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>income_level</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LZH_RCN' />
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_type]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>job_type</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LZH_RCN' />
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>credit_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[credit_amount]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>credit_amount</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti_ratio</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dti_ratio]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>dti_ratio</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti_level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[dti_level]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>dti_level</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LZH_RCN' />
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>overdue_cnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[overdue_cnt]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>overdue_cnt</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>overdue_days</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[overdue_days]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>overdue_days</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>credit_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[credit_status]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>credit_status</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LZH_RCN' />
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TARGET</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TARGET]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>TARGET</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>最终决策</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[最终决策]</local-name>
+            <parent-name>[最终特征表.csv]</parent-name>
+            <remote-alias>最终决策</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LZH_RCN' />
+            <object-id>[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+      </column>
+      <column caption='违约率' datatype='real' name='[Calculation_1344762633834498]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([TARGET])' />
+      </column>
+      <column caption='count id' datatype='integer' name='[Calculation_1344762634104835]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([SK_ID_CURR])' />
+      </column>
+      <column caption='通过率' datatype='real' name='[Calculation_1344762637066244]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [最终决策] != &quot;拒贷&quot; THEN 1 ELSE 0 END) / COUNT([SK_ID_CURR])' />
+      </column>
+      <column caption='审批阶段' datatype='string' name='[Calculation_1460211321675776]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [最终决策] = &quot;拒贷&quot; THEN &quot;拒绝&quot;&#13;&#10;ELSEIF [最终决策] = &quot;降额30%&quot; OR [最终决策] = &quot;降额50%&quot; THEN &quot;降额通过&quot;&#13;&#10;ELSE &quot;正常通过&quot;&#13;&#10;END' />
+      </column>
+      <column caption='占比' datatype='real' name='[Calculation_1460211323670529]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A])/total(COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='人数' datatype='integer' name='[Calculation_1460211330654211]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A])' />
+      </column>
+      <column aggregation='Sum' caption='income_raw' datatype='real' name='[Calculation_1460211338534916]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='[income]' />
+      </column>
+      <column aggregation='Sum' caption='overdue cnt_raw' datatype='real' name='[Calculation_1460211338702853]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='[overdue_cnt]' />
+      </column>
+      <column caption='Sk Id Curr' datatype='integer' name='[SK_ID_CURR]' role='measure' type='quantitative' />
+      <column caption='Target' datatype='integer' name='[TARGET]' role='measure' type='quantitative' />
+      <column caption='最终特征表.csv' datatype='table' name='[__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]' role='measure' type='quantitative' />
+      <column caption='Credit Amount' datatype='real' name='[credit_amount]' role='measure' type='quantitative' />
+      <column caption='Credit Status' datatype='string' name='[credit_status]' role='dimension' type='nominal' />
+      <column caption='Dti Level' datatype='string' name='[dti_level]' role='dimension' type='nominal' />
+      <column caption='Dti Ratio' datatype='real' name='[dti_ratio]' role='measure' type='quantitative' />
+      <column caption='Income' datatype='real' name='[income]' role='measure' type='quantitative' />
+      <column caption='Income Level' datatype='string' name='[income_level]' role='dimension' type='nominal' />
+      <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+      <column caption='Overdue Cnt' datatype='real' name='[overdue_cnt]' role='measure' type='quantitative' />
+      <column caption='Overdue Days' datatype='integer' name='[overdue_days]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_1460211321675776]' derivation='None' name='[none:Calculation_1460211321675776:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_1460211321675776:nk]' type='palette'>
+            <map to='#59a14f'>
+              <bucket>&quot;正常通过&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;拒绝&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;降额通过&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;中国&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='最终特征表.csv' id='最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A'>
+            <properties context=''>
+              <relation connection='textscan.0zlja780cwg38s11yxofe0w6826f' name='最终特征表.csv' table='[最终特征表#csv]' type='table'>
+                <columns character-set='GB18030' header='yes' locale='zh_CN' separator=','>
+                  <column datatype='integer' name='SK_ID_CURR' ordinal='0' />
+                  <column datatype='real' name='income' ordinal='1' />
+                  <column datatype='string' name='income_level' ordinal='2' />
+                  <column datatype='string' name='job_type' ordinal='3' />
+                  <column datatype='real' name='credit_amount' ordinal='4' />
+                  <column datatype='real' name='dti_ratio' ordinal='5' />
+                  <column datatype='string' name='dti_level' ordinal='6' />
+                  <column datatype='real' name='overdue_cnt' ordinal='7' />
+                  <column datatype='integer' name='overdue_days' ordinal='8' />
+                  <column datatype='string' name='credit_status' ordinal='9' />
+                  <column datatype='integer' name='TARGET' ordinal='10' />
+                  <column datatype='string' name='最终决策' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+      <datasources>
+        <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+        <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+          <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+        </column>
+        <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+        <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+        <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]'>
+        <groupfilter function='level-members' level='[none:Calculation_1344762630909952:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        <target field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]'>
+        <groupfilter function='level-members' level='[none:job_type:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        <target field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='各审批阶段违约率对比'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑' fontsize='14'>各审批阶段违约率对比</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+            <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+            </column>
+            <column caption='审批阶段' datatype='string' name='[Calculation_1460211321675776]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [最终决策] = &quot;拒贷&quot; THEN &quot;拒绝&quot;&#13;&#10;ELSEIF [最终决策] = &quot;降额30%&quot; OR [最终决策] = &quot;降额50%&quot; THEN &quot;降额通过&quot;&#13;&#10;ELSE &quot;正常通过&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Target' datatype='integer' name='[TARGET]' role='measure' type='quantitative' />
+            <column-instance column='[TARGET]' derivation='Avg' name='[avg:TARGET:qk]' pivot='key' type='quantitative' />
+            <column caption='Income' datatype='real' name='[income]' role='measure' type='quantitative' />
+            <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1460211321675776]' derivation='None' name='[none:Calculation_1460211321675776:nk]' pivot='key' type='nominal' />
+            <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[最终决策]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</column>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' scope='rows' value='true' />
+            <format attr='title' class='0' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' scope='rows' value='违约率' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' value='p0.0%' />
+            <format attr='font-size' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' value='11' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' value='p0.0%' />
+            <format attr='font-size' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' />
+              <text column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>审批阶段:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>违约率:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontname='微软雅黑' fontsize='12'>&lt;</run>
+                <run fontname='微软雅黑' fontsize='12'>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]</run>
+                <run fontname='微软雅黑' fontsize='12'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[avg:TARGET:qk]</rows>
+        <cols>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]</cols>
+      </table>
+      <simple-id uuid='{ACCFF7CD-85D0-49A0-AAB3-68158333C634}' />
+    </worksheet>
+    <worksheet name='各收入层违约率对比'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑' fontsize='14'>各收入层违约率对比</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+            <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+            </column>
+            <column caption='违约率' datatype='real' name='[Calculation_1344762633834498]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([TARGET])' />
+            </column>
+            <column caption='count id' datatype='integer' name='[Calculation_1344762634104835]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([SK_ID_CURR])' />
+            </column>
+            <column caption='Sk Id Curr' datatype='integer' name='[SK_ID_CURR]' role='measure' type='quantitative' />
+            <column caption='Target' datatype='integer' name='[TARGET]' role='measure' type='quantitative' />
+            <column caption='Income' datatype='real' name='[income]' role='measure' type='quantitative' />
+            <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+            <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1344762633834498]' derivation='User' name='[usr:Calculation_1344762633834498:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1344762634104835]' derivation='User' name='[usr:Calculation_1344762634104835:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;极低收入&quot;</bucket>
+              <bucket>&quot;低收入&quot;</bucket>
+              <bucket>&quot;中等收入&quot;</bucket>
+              <bucket>&quot;高收入&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</column>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='render-fold-reversed' value='true' />
+            <encoding attr='space' class='0' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]' field-type='quantitative' max='0.15' min='0.05' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]' palette='red_gold_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]' />
+              <lod column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762634104835:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>收入层级:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>违约率:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>人数:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762634104835:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2.6408839225769043' />
+                <format attr='mark-color' value='#e15759' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='has-stroke' value='false' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-markers-mode' value='auto' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]</rows>
+        <cols>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</cols>
+      </table>
+      <simple-id uuid='{B40C8D44-2932-4F60-A918-5E3B5D7AFECD}' />
+    </worksheet>
+    <worksheet name='审批漏斗'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑' fontsize='14'>审批漏斗——策略风险分层结果</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+            <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+            </column>
+            <column caption='审批阶段' datatype='string' name='[Calculation_1460211321675776]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [最终决策] = &quot;拒贷&quot; THEN &quot;拒绝&quot;&#13;&#10;ELSEIF [最终决策] = &quot;降额30%&quot; OR [最终决策] = &quot;降额50%&quot; THEN &quot;降额通过&quot;&#13;&#10;ELSE &quot;正常通过&quot;&#13;&#10;END' />
+            </column>
+            <column caption='占比' datatype='real' name='[Calculation_1460211323670529]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A])/total(COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='人数' datatype='integer' name='[Calculation_1460211330654211]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A])' />
+            </column>
+            <column-instance column='[__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A:qk]' pivot='key' type='quantitative' />
+            <column caption='最终特征表.csv' datatype='table' name='[__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]' role='measure' type='quantitative' />
+            <column caption='Income' datatype='real' name='[income]' role='measure' type='quantitative' />
+            <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1460211321675776]' derivation='None' name='[none:Calculation_1460211321675776:nk]' pivot='key' type='nominal' />
+            <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1460211323670529]' derivation='User' name='[usr:Calculation_1460211323670529:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' />
+            </column-instance>
+            <column-instance column='[Calculation_1460211330654211]' derivation='User' name='[usr:Calculation_1460211330654211:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[最终决策]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;正常通过&quot;</bucket>
+              <bucket>&quot;降额通过&quot;</bucket>
+              <bucket>&quot;拒绝&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</column>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211323670529:qk:2]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' value='true' />
+            <format attr='font-size' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' value='12' />
+            <format attr='font-weight' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' />
+              <text column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211323670529:qk:2]' />
+              <text column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[__tableau_internal_object_id__].[cnt:最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>审批阶段:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>占比:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211323670529:qk:2]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>人数:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211330654211:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontname='微软雅黑' fontsize='12'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[__tableau_internal_object_id__].[cnt:最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='微软雅黑' fontsize='12'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211323670529:qk:2]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.58171272277832031' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#f28e2b' />
+                <format attr='mark-transparency' value='206' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211330654211:qk]</rows>
+        <cols>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]</cols>
+      </table>
+      <simple-id uuid='{F18A432E-E36B-45B2-A2C6-BF1AB3773328}' />
+    </worksheet>
+    <worksheet name='通过指标卡'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑'>通过指标卡</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+            <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+            </column>
+            <column caption='通过率' datatype='real' name='[Calculation_1344762637066244]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [最终决策] != &quot;拒贷&quot; THEN 1 ELSE 0 END) / COUNT([SK_ID_CURR])' />
+            </column>
+            <column caption='人数' datatype='integer' name='[Calculation_1460211330654211]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A])' />
+            </column>
+            <column caption='Sk Id Curr' datatype='integer' name='[SK_ID_CURR]' role='measure' type='quantitative' />
+            <column caption='最终特征表.csv' datatype='table' name='[__tableau_internal_object_id__].[最终特征表.csv_501E85C9E5204FF09476BEC787F1D14A]' role='measure' type='quantitative' />
+            <column caption='Income' datatype='real' name='[income]' role='measure' type='quantitative' />
+            <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+            <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1344762637066244]' derivation='User' name='[usr:Calculation_1344762637066244:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1460211330654211]' derivation='User' name='[usr:Calculation_1460211330654211:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[最终决策]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</column>
+            <column>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762637066244:qk]' value='p0.0%' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='auto' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='20' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211330654211:qk]' />
+              <text column='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762637066244:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontname='微软雅黑'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1460211330654211:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='微软雅黑'><![CDATA[<[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762637066244:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C760BBE5-2B97-43EF-9CB8-9E268AEC5ACE}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='智能准入策略——风险分层与授信决策效果验证'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' preset-index='0' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='最终特征表' name='federated.1s7zu2z1ez0ayc17l2jiu0136biv' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1s7zu2z1ez0ayc17l2jiu0136biv'>
+        <column caption='收入层级' datatype='string' name='[Calculation_1344762630909952]' role='dimension' type='nominal'>
+          <calculation class='tableau' formula='IF [income] &lt; 50000 THEN &quot;极低收入&quot;&#13;&#10;ELSEIF [income] &lt; 100000 THEN &quot;低收入&quot;&#13;&#10;ELSEIF [income] &lt; 200000 THEN &quot;中等收入&quot;&#13;&#10;ELSE &quot;高收入&quot;&#13;&#10;END' />
+        </column>
+        <column caption='工作类型' datatype='string' name='[job_type]' role='dimension' type='nominal' />
+        <column-instance column='[Calculation_1344762630909952]' derivation='None' name='[none:Calculation_1344762630909952:nk]' pivot='key' type='nominal' />
+        <column-instance column='[job_type]' derivation='None' name='[none:job_type:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97916' id='8' param='horz' type-v2='layout-flow' w='98828' x='586' y='1042'>
+            <zone h='97916' id='6' type-v2='layout-basic' w='98828' x='586' y='1042'>
+              <zone h='18234' id='3' type-v2='text' w='98828' x='586' y='1042'>
+                <formatted-text>
+                  <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑' fontsize='20'>智能准入策略——风险分层与授信决策效果验证</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='44836' id='5' name='审批漏斗' w='49414' x='586' y='19276'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='44836' id='11' name='各审批阶段违约率对比' w='49414' x='50000' y='19276'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34846' id='13' name='各收入层违约率对比' w='77891' x='586' y='64112'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34846' id='15' name='通过指标卡' w='20937' x='78477' y='64112'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='6500' id='10' mode='dropdown' name='审批漏斗' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]' type-v2='filter' w='16800' x='80300' y='1625' />
+        <zone h='6500' id='9' mode='dropdown' name='审批漏斗' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]' type-v2='filter' w='16800' x='80300' y='8625' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1300' minheight='1300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='24' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone h='18234' id='3' type-v2='text' w='98828' x='586' y='1042'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='微软雅黑' fontsize='20'>智能准入策略——风险分层与授信决策效果验证</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6500' id='10' mode='dropdown' name='审批漏斗' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]' type-v2='filter' w='16800' x='80300' y='1625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6500' id='9' mode='dropdown' name='审批漏斗' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]' type-v2='filter' w='16800' x='80300' y='8625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='44836' id='5' is-fixed='true' name='审批漏斗' w='49414' x='586' y='19276'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='3' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='44836' id='11' is-fixed='true' name='各审批阶段违约率对比' w='49414' x='50000' y='19276'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='3' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='254' h='34846' id='13' is-fixed='true' name='各收入层违约率对比' w='77891' x='586' y='64112'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='3' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='254' h='34846' id='15' is-fixed='true' name='通过指标卡' w='20937' x='78477' y='64112'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='3' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{AE28DDAC-84F0-4025-B407-DECD12E96188}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='审批漏斗'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='dropdown' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]' type='filter' />
+            <card mode='dropdown' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</field>
+            <field>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:job_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B89DB611-3F97-4EF9-B961-7D50E1B10F5D}' />
+    </window>
+    <window class='worksheet' name='各审批阶段违约率对比'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1460211321675776:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{15DBACCB-9D58-4E07-8159-138E16F99D09}' />
+    </window>
+    <window class='worksheet' name='各收入层违约率对比'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[usr:Calculation_1344762633834498:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1s7zu2z1ez0ayc17l2jiu0136biv].[none:Calculation_1344762630909952:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F26BD81C-2125-432D-9F9F-3343C2A1BB16}' />
+    </window>
+    <window class='worksheet' name='通过指标卡'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{35E23055-9644-44A0-92CF-A84400C76B9A}' />
+    </window>
+    <window class='dashboard' maximized='true' name='智能准入策略——风险分层与授信决策效果验证'>
+      <viewpoints>
+        <viewpoint name='各审批阶段违约率对比'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='各收入层违约率对比'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='审批漏斗'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='通过指标卡'>
+          <floating-toolbar-visibility value='1' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{74CC3944-757A-4C7D-A6EF-B8C5126550FE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='各审批阶段违约率对比' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='各收入层违约率对比' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='审批漏斗' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='智能准入策略——风险分层与授信决策效果验证' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO3deZRcV33g8e99S21dXdVb9a5Wa7MkW5It2ZaRvMkrxjbYgQQICTgBJsmE
+      yWS2QzKTc0hCmITMyZA5yQQSMgMzhCEkgThgDHjfZVuybEuyrLUltXpfal/feueP6m5JWAL3
+      IvV2P+fUqVe33nJf9f31ffe9d+8TUkqJoixT2nxnQFHmkwoAZVlTAaAsayoAlGVNBYCyrKkA
+      UJY1FQDKsqYCQFnWVAAoy5oKAGVZUwGgLGsqAJRlTQWAsqypAFCWNRUAyrKmAmABkV4Z5/hT
+      XLiLho83+DrS85DFAbzRk+csWJ3fGz2IX0rhjfWcv2RhAGlVfnJruMcfxa+UQdo4Rx9H+u/c
+      riwN4Y0cn+WegZQ+0rN/4uUgJdV3z0b6PtJK4Zx65bzfQFpp/NwYsjRczS8gpcQvJfGL57+k
+      VZz4LQ7gl3IX2J9h/OxwdXvlFEJ1iFk43ENfp7L3u+B6GFfcjnfqRUQ4ir7qg+hxD/vYIfSG
+      evT6Nqy3nkH4eczrPo3z+j8Suv+PKP/9xzCv+yT2a98idMd/QW+/FmEa2C98DjctCN//hwhN
+      AOAc+CrWy99CRNvRauN4qQFAYF75EfzhJ/FzOUTtWvR6Def4AbT6dgI3/z5GomNG++aP7qb4
+      j/8eUduCAPBtfJEg+tDfUf6HD+AX8gR2/gF+zzdwRwYJ3v4FzNXXAj7W47+NH9qKEU7hjFqE
+      7/09oEjxf96Mvvr2qW3I0hDUbCJy7+9S/u7PI0Mb0eNNU99r7TsR5UO4GQ1yr+Cl06oGWEgk
+      JnqsCdBBOhDpxFx3I9LO4Rz6AVQG8Ppfwz78BOg1mJvuBz+M0XUF1jN/hPQCyHwfeC7eyEGk
+      6wEC88bfQyafwzn15tltVUqYV96HiDQhi0nMqz6AVtuGllgHhNFbtkDlMM6hpzE2vB9ZTKFF
+      4rPaP61+Pcaa+wh/8EtoiSsQQkx8E0VLdOMe/hpuqkxg2wepPPqvcU7uxX7pC7gph9DOhzCu
+      /S2E9RaVJ78EvgR8ZCl59uXYiGANSIm0y+gd29E7r596afFm7IPfwT32KGghtFgHxqz2SJlT
+      Wk0Cv1TCWLsdEWzDaDHwcwX07h34zjG88RSykiWw81/hvPl1nKMvELzlVkRrJ95zf4j0yvjZ
+      wep7ZgCoVu4ycwS/WMR+5cuY3X+D0DX0FTfgHnsBvaEN5/B+tEISvWl19XDKGsUdO4kwoxjr
+      78B96/9BqAVv7AiwamY75/sQaobsXkr/9DDm5o/gJZ+Z/BJpuQTf8+t4p57HS48R2PEZ9Hgd
+      5Rd3g1ZH+eFPV/fFscE7UT2kMxLoK6/GH+sHQNCI3nF1dVo3cfb+Bc5EjMlKjtDPfZvANb+I
+      0zuEN/IUxup7VAAsJFriCmRpBFnoQhYPAeCdeY3wdb+BdzQPRg14Zfyxt0CLgZdGeh7u7j9B
+      a7oeMTKEFm9H6EfR6rpA05C+hfXsn2Le8Fn8nm9iv/EIgeseQBgS98xBzI03IX0XEYzi9T4F
+      jdsh2IzRtRlZ7MUfPYGx4QPI7An8sUO4h7594cwbOnjeZMy98+t1tyKMCHrnapxjr6O3b8Q5
+      /Cz4LqBhdKzD3vt/0RIbwNfwDv8D5qaPEfnIt7F3fxHfayW49f2Uv/cJgnf/DSIkwC0hLRdR
+      c/YwRyZP4Pa66Os/hj6RJsIJnNe/hBBFrBf+FuJbMdfvwj70tAqAhUSE6hHauzsqlZ4ksPlD
+      yPTbuAO9hK7+JM7RZ9Cb1uKYe9CbNyCEg/305/ArtUS2fhDZvYriP/4WItqI2dmB1tiOe3o3
+      Qgjco9+HUCfGymuwj/1v/GQBAnEgi7HyJpy9r6Cvup/g9Q/NaN/cQ19DWv1Ybxwi9N7PYj37
+      P8DXsZ79E5Ae7smXCWz7NF5mHC2Uwq3ZgggaUKngntmHeeN/QzSsAt9GBGuRY3sgthItEsY+
+      8CzBG34ee9/3CN702+CMIq1zGsBaBGkVINhG8LbP4KZ0zCuvxTmxTwXAwiORnou4QBxoibW4
+      Y2+iNa1DHvkR9p6vYV79EPqGDyJCQSgP45x4CT2xEufQP+MX+nCHhgk/+GWEYSAS1xPe9RvY
+      Pc9A2gSthtA9f0r5e/+O8H1fxN7zZZy3HkFLXIW+8na83lfxeg9jvfwXyEw/5iz2yu3bR2Dn
+      Z9HrEmjRBvQVt1J59NP4tgFCJ/xLj2I9/FG8dAo8C+n5OEeextn7RbSVH0JzD1H4y08i6reg
+      RYL4yQzGhvtwDvw1yDj2wR+Cn8Hp2UP4zt/CoHrmqfLdD+ONDUDNGrTaMJXH/w593cepPP45
+      MGLqLNCCIj383BAi1slk+9DP9SOibeAUQVQLizCDF1i0gixmELFWxLnpvofQ9HNTkJJzGqA+
+      fnYIEWs/J+0sPzeAqG1HFocQoRaEob9jnne1a24F9OB525BuGYSJLIxcdPvSqYAR4h1fTRRb
+      6bsI3ZxIkuCWEWbk7GyeA1TbBEiJXxyvHjI5JUSgRgWAsryp06DKsqYCQFnWVAAoy5oKAGVZ
+      UwGgLGsqAJRlTQWAsqypAFCWNRUAyrKmAkBZ1lQAKMuaCgBlWVMBoCxrU/0BpJQUvrITPbFh
+      PvOjKOeRVg5jze0Ed3wG6+W/wu15GhGMzdn6z+sQoyc2EvmFr83ZyhVlttz+vXh9e6Y+B3f9
+      Lkbn9XO2fnUIpCxrS65LpPTKeINvIdOH8W0TvWUtWn0HXv9bID3wsxhXfBSv73H83AiynAck
+      WtM1GKu34g0eRpgO0qvH6Fj/breKc+Dr+EWJCIG0BXrHFmRxHFG7Ar//ObTWG9AaW3AOfH9q
+      KWPt/cjMfvyCg97RhXPiAMEdv4pAYh/4NlptAlG/Bb2+Hvu1b1RHRADQawhsuR/nxG6Mjk04
+      h3+AsfEDCDeNc/xFkD4IgXHVL6HHG+b8N15KllwA4BVwDn4HoTn4bgB/9E30ljU4J/YhIhGE
+      7uKlMhjd2/AHf4iovwKki5/txx8N4Q+9irQLiMab4F2OASWdLN7IKaQUkLIQgSC0duIceRIh
+      c/iFHOL0PoK3/jremTcwt/487qFv49VdjRzfj5ccxDk0jlbXjLUngm6M4XutmGuuoPzE5wne
+      8Tu4x59Ga90MgJ86iCNyeGP9yNwQ3umXEDUdaIESfnYcP3kQrbYeP3+fCoCfYckFgAg0QHkQ
+      X0qkG0BKncDmu3B6XgffAb+C3r4dobnIShqv9zlksYC+5l6Evg7fAqNtFV52GLfvZfzUmfM3
+      oGvg+edv04xVR1cbPYWfGUJrWIm0bGR+AEIRtIZuEBJZTKO1bMLe/SWMtXdXF/ZsRLQdvWUt
+      eCZa0wr8/mN4Q69SSb9e7RNbyiCinYhQBDyJvmIHenMr7tAIQq+gtVyFX8qgN6xGhAZA+oho
+      J1oodHl+9EVsyQUAAJqJCITACYFdglAdettmZO40Qg/gj7yK72Twyxm0tuuRyTNgpXHefgRZ
+      yGAPvwShLrS6+zFWvIsGlxbAzR9Bq+/GL6TBcxDBmuowJzURZDEFeOBV8NNHEXVr8EYPIyoa
+      wisjnQpSWkg7hdZxG4Htn8b78Z8Ruv0/Un78L9BqY/iFAfz0YUS8E/wAwri2OrZP3z70FTfh
+      DR3Crw3iD76CnzkDWhSt8wR6U/sl/7kXsyUYABrB2/4QmTuEV45jtHTgp99C1CTAHkfU1OMX
+      cujxOoxVu8CMIV0Lol0Ed34CAO/MY/huM+bqre9uk76FdP3qOJXBBFrAQ1oO5lUPIK1B3JN7
+      QBj4+RSBnf8JPbESmTxI5ZVvoTWuJLjuVpwDD4MM4GeOYZ/eT2Drh6k8/nn0zruRTglz4/24
+      p3ej1bUj8wVEOIrWuA7fTyFLyepICJ6NufP30E4/gbHyGvx8Bgm8c6wFZdLUqBBSSsrf+ZQ6
+      DaosKJOnQSevA+grtqvToIoyV1QAKMuaCgBlWVuCjeCFRboOI6NDVFxBvK6B0YHTBGvqiARD
+      FPIpjJo6mqIGyVSJinRY190931leVlQAXGI+kBzsZ8SSbI5E6evrRwskqQm3ETQyyGIFaQUY
+      GS3h49HV2UXQUBXz5aIC4BLTDZOWljaEDdFomHgsSsU3cR2LaE0YIxxF2nki0QjJ8VFc11MB
+      cBmpALgMGju7aaQ6IvP177lxKl1K+RMjIr/be4+UuTLn/2o8z5vrVS56QogLDv19oTTl8pgs
+      p6quVZa1BRkA2bEBHn/yWSzb5tknH2NwPIdTznFmcGxqnv7TPZRti2eeeIyhZA6kT0/PqXnM
+      tbIYLcgA8LQgq2srPLH3CJu3buN7//wwu5/7Ec/trj7m08qP8YXf/zypssPV27byvX/+Hsff
+      3M1ffv3v5znnymKzIAPAL6d58uAot117BY9//2F23X0P23fehFl9wjJ/9ed/Tn1TI4OjKX78
+      /X9h586t/PU3H8GwsuTLznxnX1lEFmQAvPTCS8Rqg+zf/Qz9BRgZGkTTAzQn6nnmmef4N7/7
+      +9x3922ECgMMFgXpnM0f//HnufXWm6kJqRNbyru3IEvLA7/4K1PTO28/m377LQnGxsYIBILc
+      9N73A7B5646p799///2XK4vKErEga4CfJpFIzHcWlCVkQdYAbiXLjx9/lqNnRrnrhit5+bUD
+      fPhXfo3sydd48uUDbNx6Mz2vPMLV9z3E4P4XELUJgsJn1227VOcPZVoWZA1ghOLs3LqW1eu3
+      sPnaGwgKB1/Ciy/t56O//FGOHt7PDVs3UbI8DNOg78h+xnNlskVrvrOuLDILMgAAnnz6ZW6/
+      dTvf+l9f5sqd9yAL44RDOqd6zxCqqZ+YS7DrtltpSLQRoMJzz++e1zwri8+CPAQCuOmue4kH
+      BNtu2MlIaphsjc5dP/dh3nz9TT70/rvwiilazVpsO889H3iQk4feYMX6LfOdbWWRWbAB0N5e
+      Hc1g49XXsfGc9Ftuvbk6EW+cSKm+b942d/1EleVjQQZAb+oUjx/94YyW/dDVH6Uh0vizZ1SW
+      HCklQ0NDtLU00XtmiM7ulVRyafKWh+HbhKMxAuEaAvrZUyULMgBKdpFTyZ4ZLWu79hznRllM
+      PNclPTJGU0eM4eE8wi/huS62V6JvKM2KlR001sXwfR8p5cJtBCvK9Ekq5RK+Jhg4PUogCAIf
+      xxckEm00NcWxLQtN09A0DcMwFmYNoCgzIYTGuvXV51s0tU6m1k5931Vb945lphUAuUySwdE0
+      YQM8LYBnFQlGAzgFnfq2ZhpikRlnXlHmw7QCwLFt6hsbsUsFpOsQiNZiW2nGxmzaVq3A87yp
+      Y6vZ8GaxDs/3cF13VttXFg7p+z97plmYVgAITaNcLNEQjyK1AG4lT33jOjo7DFzXRg+EAdB1
+      fVaZ0jVtxt0FdU3HMNSR3VLhape2mTqtktLQ1MJ5o83X1kxNBlRzQlmE1FkgZVlTAaAsayoA
+      lGVNBYCyrKkAUJY1FQDKoiSlJJlM0tfXN6v1XPTcpXSLHD42SE00zIquThUpyoLiWiWOHjuO
+      57rE6hqIn3NKfjouUq4lx48fppDL0nOyj1le2FWUOWcGIySaGojFYjMu/PBTDoFMI0Apm8SI
+      1qqO5srCIwSxmgjRaA1jqcyMV3ORQyDBqnVb6F6ziZ6TJ1GDGCsLje+UGU5mSDQlCAVmfhfC
+      RWuA3hNv89RTTxKKN6saYBbyyWGefn43VqXE0088xunBcUDy+qu7GUkXsIoZ+oeTZMYGePyp
+      57C9S3vz11IhEBhOhb7xJMVCecbruWgArFx7JXfeeRemV0L9SWbuxz/6Edb4GV554xXGrFo6
+      WxoAj87OVh7+7iO88Ni/8OLrh5FakM5wnhfenN1ZjeVCGEGijQlieBQqpRmv56ef3BGCltZW
+      dQZoFjRNMpLOEAy10qgN8XffeQzQ2f/aa9x5z13csONGDA3cUpoXD6fZuaVzvrO8KPiuzejo
+      KMI08dyZP5RFle1LrKG+ATMQIiBcMgWbrpYannn6Gd44eoahoUH0QJhEQ5yXX3qJmpoAgyPp
+      +c7yoiB0nYa6Okzdp76pfcbrUfcwX2K3ve/Bqelt12zBKecpuga33X521N9bGzth++b5yN6i
+      JTSDNevWzXo9qga4zMxwLXW14fnOxpImpcfI0BCOJ/HsCpl8kUKhgPQcXO/8i1qqBriEfLvI
+      D3/4YwoyxIq4wSv7DvLQb/5b0qfe4tEn93DXPbfwyA+e5jc/+SA/ePQZrth8NZarceN1m+Y7
+      64uamxumd6xCUysMDIzi+x5eJUPOirBqTRexSHBmw6LkM0l6B4bpPXmCk6fPcPzoYc4M9NBz
+      9DSp3Mxb4kuVFqhh5w1bKZUtdtx8Mw0tnTTVBFi3aRu7btrIlRuuZEVTFKEb6IbBi889j+9V
+      BwJWZiFYT3PEom8wje85lC2XpuYOggFIJ8dnPixKbbyefHkEzwyqTvHvQiU7yFe/+Sif+MTH
+      OLL3eVZt2c74yDDhkMYbb4+y6RoXz/cxa5rYtnElzxeKjPWdpGflalY1zfzy/lIyk07xZihM
+      1+oNaJqGlPVICUJArP6dz5aYVgAUC3kkGvGY6hT/bgQidey8fjMDQ8OsXnsNq+sTpEcGCNfU
+      c999d2MYBu+9914ChkG8fS2f+PgW3jh4nDUtcTR19RGYaad4gTbxA1af0XzxOadVUmpq49TU
+      xs8mqE7xP1UgHOOWXbvOS2vr7AKgJlr93NJaHcGpubkZgO3Xb71s+VNUI/iSsg89jDf45rSX
+      MzquxbzyA5cgR8pPUgFwCcnsAP7o29Nezo/N/MKOMj3qOoCyrKkAUJY1FQDKsqYCQFnWVAAo
+      y5o6C6RMS2r4DAdPjnJFZx0HDvewYs1GymOnELVtbNt0xXxnb9pUDaBMy6M/eoLxE2/h13ew
+      JhFkMFVm3/632bhu1XxnbUZUACjTokmHTDFHMe/wwps97LpuHVs3b+Qvv/y3LMZ7+FQAKNPS
+      2NiAGaqhJgJNiU4MzWJ8LEtXd/d8Z21GVBtAmZZ7Hvjw1HTH+98LwPsefGC+sjNrqgZQljVV
+      Ayjvgs8/fOPr5Pwwn3zoYxzbv4cXXtrDjbfexKv79rOyq5vRwV5Wrb8Gy3a4dee1853hd03V
+      AMrPVhwkq7dRa9hULJeNV19H1JQ4VpGBvj7SBQtdN9j9/LN4UuIvosFkZxwAUkp6T/UwOj7E
+      2PCY6hK5lAVrcfJJKpZDJp3kn77xVbquvY3hEz188KFPkRwZYue2K2mMmBSSvRwamvlIbZfb
+      jA+BpO9jBMMU80l6T5e4Zdf2ucyXspAYcd6362rcYCOeXWHLte9haHyc6+5+gMP79/ELH/kI
+      XjnHxz/1K7zy+ttc1Ta/o1645Tyn+odpX7mGSmaUfMXFkBZGMEZDoomAfraL2IwDQGgaeDax
+      +jaurQ+QyRVoiEfnZAeUhWf1hi3nfFrJ+ompm3dNjG9UGwJg5w3zf/yfSWbpWJUgNZIH6aJJ
+      D10XDA6N4EmfjraWqXlnHgBC0LGie+qzlHKqU/xsNYQb2bXmzhktGzYieN7Mh8qD6r7MtE/y
+      uUT7teiRpukv17B61vswV7xsFi+ZmtGygVXdzHZocX8GgwU3NDdw8vQwiZZWPDtA2ZbU1YYJ
+      RFx8ef5R/5ydBRJCoOs6Qgi0WT7duyXext3xtjnK2fT5vj/rfQDQu3cAO2afoRnwfX+iQ/js
+      CqDe0AANDT97xkvEm0H2tUCEtWtXT3yKTKVPHpj5vj/1j3rOT4PORcFJjQ2TzhVAQiASo7Uh
+      wunefrRgLatWdpBJjqPpMD46TqShlbDmEK1ropAcwog1Uxua3W7NxT5kxkcYTpeQdp5wbSMr
+      2psZHhkloAuKlku0phbTFKTGx5FmhNa6MH4giukVyVQ0Whpj874PF3LmTC/hYICy5dDW0cnY
+      yBCxkElRhGmui85JzXkuTdOY67pw8rfRNG1hXgeIhMPkUqNoDavpaIxw8I3X6D3TB8EollVG
+      d4okCyWGh4boXu3REg9wsneAcnaEcMt6rr2ye753gVxmnEzGopwZJdyoE6bAcy++SV19nEAw
+      yLo1q+g9M8D4+CgtHV3Uh1o5deIUvlMiY4dpunEb+gIbG6VcyHJw/5tIPcQVa1djFdMc3P8m
+      6VyFSFDnxjvfR2M0ON/ZfFemgmCe83FBufEBxvM2YyNDFMo2K7tWoOuCUChEW0cn0ZDGaKpI
+      MGCQL5TArVDX1EykppbOzo75zn6V7zM+PEipYlEolUAP4LsWvu+Ry+UwDcHoSBI9EKCYLxA0
+      NMxILbFohM7OzgVX+AGk7+JqQWojJgMDA+iaiRmO0taaoL5Gp1BeGAOSTceCqwGk9MnmC5RK
+      FWKROnLZHF4hzdp1ayiUJCXbJVtyiAYEdtkjlc2Ti+k4pSQ9PSfxQo0ktqyf98j2pGTjlmuo
+      JIfwaxNEwiFa29oJR2swNJ2CI6mPR3B9h/HxFCOpDE7Zpv9MD0a9x+quBAF9vvfifIFQhFg0
+      iobDqu6V2K5La2s7qbEhEl3dFFMpSCyuEe2EnBiDUEpJ+TufIvILX5vvPF2Q5zoI3UBbJA8s
+      c10HXTeQvgeaXn3MlPRxfYmhaUghFs2+nMt13amTHZOk7+N6HoZhzHkbwO3fi9e3h+COz2C9
+      /FfoK7ZjdF4/Z+s/rwbwxg5T+qdfnbOVKxfmzHcGLpFLsV/SymGsOfssBevZL2IHZ3eC4FxT
+      NYCiLEcL6yBTUS6zqUMgKSWFr+xET2yYz/woymV1XhtAT2xcsI1gRbkU1CGQsqwtuOsAysy4
+      PY/gFyVafRsi0owwNNxTz6E1dILejtFRHbPHeetb6KsfQItUz9c7B/4PfnGyL4eOsfZGZKkC
+      Mos7cAKjewd6XR1ufy/CzCLqrkdvaMLr24Msj+MOn8bo2oYI1eJnByHYgLFyO/ber2Ku3YmX
+      tdBjOl7awlyzfdY3x801FQBLgD/yKvbebyFia3GP9GBc9Wlk5nX8Qgqv91mkL7BknMjP/Rla
+      QzvWS39D6M7/gBDgHn8c0VB9RKs/fgzjygeRqVdxjz6KNz4IPnh+P35JIItn0OpexfbjaGYR
+      vzCIX3KQxTMYa+/BzwzgnfkW7tFOvP7XEJrEyxShvRl3eBjnyPcJ3/sFxAK6yq0OgZYA6TmI
+      hnWIcA1a3Wq8oVfBcUE6gIHefg3mlR9ECPBHDuL1P4833l9dOJxAhGsRZhi9YycyuQfn0OMg
+      DBA60s6jNayCYDPm6h3oq+8A3QBDR9oVsMughxHRTuToS2iNmxGhdvTWzeht68Atg2vjDx8h
+      dNvvLKjCDyoAlgS9/SYonkGEYohgEBFqBd3CH+sncN3HsV/7e/SOTXhDu3FOnyLywH/FeuYP
+      8PP9+Olh3J6n8FI9uAP7wGxARFcSuus/o7dsAisDWhisQbR1DyI0F7DA0xGBGjB18EHmB8GI
+      IB0fc91NMDFMloh1gq5jrH8AZ99XkAukn8MkdQi0RIjgRG88YSACYYLXfw6h/3fstx4ldPtn
+      cd/6DjjDhO78HFptHcGt9+L2vYF51YN4p19Aq1uBlx5C5oYRERPrlW9WgynQiKzkqrVAJYl7
+      9Cn07vsIrL8JKv1U9vyQ0C2/hiycBPHLaHX1eKcfAzMBEvzk2+iJW/F7HoNoN1yi27RnatHc
+      C6Qol8LCCkdFucxUACjL2py1AXzfx/O8Ob8dVlEupTkLgOpj6eWsnxKvKJeTOgRSlrVpBYCU
+      PqlUujrteziOh/QcytZS7eKhLHXTOgQaHhhAkx652nrc7AgVN4RbzuDqJt2dHfi+j+pfoywm
+      0woAXYN0pogWL2FqgkwmheZVqEhDtQGURWlaAdDc1klTq5wYUyVC3fwNGKYoc2J6Z4EW6UgG
+      inIx02oEu5USp/sGkUA+kyRfrDA2MkQ6W7hE2VOUS2taNcBIMk1TwCNVgdpIkGSqRMgQpDJZ
+      4rUR1QhWFp1pBUA0aDCQLNEaLVEuFSmWHaTpEzBM1QhWFqVpBUC8qYV408TDBWoixFUjWFnk
+      1JVgZVmbdSN4dHiQTE41gpXFadaN4JpggEK5QiyqGsHK4vNTA+CxZ15iw7pVrOxsBy7QCC7Z
+      jA2P0da1RjWClUXpggEgpeTRJ5/nqedfRRPaVABcuBG84jJlVVHm3kXbAHWxWu64+Qbu2jU/
+      D3lTlMvhgjWAEIKbbtj2jvRiNs3gWJpVa1aTTw7h67WUksMk1q4ldMmzqihz76JtgHIxR65g
+      EwiZ1MfjAKTzRTpiBukKNNbXMTJWJh6J4HL20ZOqEawsJhcJAMnYyAin+gZoam4nFoujC2iq
+      q2VgPEdrtEQ+V8T1PEqejZErEI1FVSNYWXQuEgCCxuZmUmMZGpoT6BM3gIaicdZEq7UBkQjx
+      +suTSUW5VC7aCI6EdELxBvKZLOqgRlmqLtoGGBsdwHVNWlrO3vCTGh1mLJlm5fqNlFIDVLww
+      xewo4Wg9ne0tlyXDijKXLloDCK0W2xmn91Qfk11gXNcB6ZMvlNA0jUw6g5Q+tqM6xSuL00Vr
+      ADMYpi5Wz/BYeirtQl0ifd9HLLABT5WlZ6Cvl+aOLoRT4vjpIdoSdUTiDfiOTSg085PwFw2A
+      XDZFMpUlGAyeTbxAl0hNFX7lUvNy7N3zBis3uARKI2SMGJXTJxkdeJa2DTvYsq5jxqu+aOmt
+      idTS1FRHtPbsQ4nPvRs0kxpjLJlhaKCPXLE84wwo03N4/z6eevpZKh6cOn6E5x5/jMeefoaD
+      bx/FX6pnK+wSejiGlR8n1tpFsa+X9u4udDPG0Ej/rFZ90RqgsbmZRprPSzt7N6ikUrZxnSLl
+      cpFCxSO6qktdCLsMLNvGdSxsyyGXy7B289Wc6TnGmd4TeL7Gpg2r5juLc89s4u47bpy6xtTc
+      nEDXdXbdeTtSSlzXnfGqZ9glsoz0HKRm0Fhfh29E1N2gl8naK9YRGM7h2UVMwyRXtNh8zTbK
+      +TTBeAuGsTSfeTK5X042T/HtE9TfcPWctD3n9AEZnuepAFgCpO8jHQffcZGOiyViPQsAAAYO
+      SURBVHQnp8++S8fFtx38yelz3qfmtSeXmUizJ763z5l/Yh2+PTntVl/22TTpOHi2g7Rd7GwB
+      v2JRs2YFNWs6CbU3E2pLVF+tCYIt1ZcRCb+rfV2a/y4WOymRrotXKeOXSvjlcvVVKuFNfPaK
+      JfJ7X0NKSai7u1qY3MnC+ZMF1p343jlbCKemzymsroNnu+CdPZSdOqKVZ6elnMjjRDqSqenz
+      5pn44vzlJtZnGGimiTB0hGkiDANhmmimAUb1XY+EMGNRhGkgTAPNMLEzOXIHjxForKN44jSp
+      V/aB7yJ0gdAEQgehC8y6KMHWc4KiOUGwuYlgIkEg0USgqQkjHJleAJx7N2hyuB/bN5BOiUAk
+      Tmtz48z+2EuE9H2kXUFWyviVUvW9XJ32K2Vk+ZyCPDHtTaaVSnilarpXmij0toP0mSpAZ6fl
+      eZ8B8ntfq07rOkI3wDCqBcowEIZ5zmcTETAxImGEUZ1PM0zEZKGbTJsskEa14AnjbAGtfp6Y
+      xzQn3o3zCvDkMtXpd74LQ5/dcySknHresPR97FQGa2QMa3QMa3Qce2wMa3wce3yccv8A2QMH
+      wHOqQaKfDRK9ZpoBcPZuUInjge9VKBULeFpocd4N6jpIu4y0SkirDFYZaVU/+5PTlcm0MlTK
+      SGuykE+8yhOF26ogfXmBQjtRYCXVpylOTAsziAiFEMEIWiiMXhPFaEyghcKIUGTiPTz1Xn2F
+      0MJhtHAELRzGHhhAGAaRTZuqBXqBj9o3VQHM8ZMi9boYkboYkfVrLjqPk81ij4/jJJM46SRu
+      KomdTk4vAM7eDVqGgIFHEB0IRi9tI3igt4cjp4e545b3sP/1fcTj9YyWXVrjUbq6VuD37kMe
+      egJaN4JXLdRThdkuTRXgswV6Is31Lvjf9dyCysT3UtMQgTAEwohABBEIozc0YwTCiODkK3J2
+      OlSdnirAEwVdC098Pwe/U6Sra9brWC6MxkbCje88SplWAJx7N2hNJDKRmph15n6WlrZWxrI2
+      nlWid2iUlopDyXc5MthHoCZGYv+jyN59yBMvVwurnDgoNUJIIwxm9SXCMUS8pfo5MJF2TqFm
+      ojBPvovAOYXaMBf8f1hl+hZFI7iQzrJ24wbyhTRrV3YSrmshEhCkx4YJBoNoO34Zv2kV+tod
+      EKmfKOAhhFBXqZWfbnaNYGlgSBvL1+leMfPL0T9LXUu1Uz71DdTVn707taWltToRXY2eWH3J
+      tq8sXbNqBEvfJhIxCYUaFmcjWFn2ZtkINpCGQX20esOcuhKsLDZz0AhWlMVLtRKVZW1aNcC5
+      XSLHzvRgSQPhlEl0dBOrUSMDKYvPtAKgbDk010UoOxL0AIbrkC2VkaMjRFeuUI1gZdGZVgC0
+      tTUzNJ6j3itjxmtxMaiLx9ACNep2aGVRmlYAaEaQjtbJK7+TjeDo3OZIUS4j1QhWlrU5uxVi
+      8kKYoiwmcxYAy7UNMBn0y210jKXS+29O/2qX4wexS3nS+QLZbA7XLlEsWSRTaTzXYXx0FNeX
+      SCkpFouXPC9QLfiXq/BXSgUqlkUqk8WxKownU/hSIqVPsVS6LHmYdLkKfz6fByCbzZBNjpEt
+      VbCKBZKZLADS9yiWZj4qyaK4G/Rc6dFBTmc8woYkGjApORaRaB3FfI58oYDlOLS3d9B/+iSr
+      NmwioC+dW5gH+gcp5LM0rOgmMzaKLcCqVGhvb+f0yR42XLkJXVs6+zs6MkLFsikUihjSYihd
+      obHeZSSVRIvVUikVaW9r42TPCTZv3jyjbSy6elsInWg0gONIotEomiZwKxZCN2iIR0jnLSrF
+      LE1tHZw4ehRvCQ2WUxONYoYClHNFNF0nFjEpWD6lfIq2tnaOHe/BX0LXYYIBk3w+RzAcJhqv
+      p7HeoFAEQ9cJmRLHN8hnxulob+PIidMz2sacjgpxObh2mYqrYWrVfqG6LrAqDsFwCMuyENLH
+      CIQImAZSytn1PV1gbMsCAa7jEQgGcNxqR/hAKIRpLL39BahUKlNDH1qlPL4RwcDDA1y7Oiyi
+      MYt9Py8ACl/ZiZ7YMKc7oCgL2VQAKMpytOjaAIoyl1QAKMva/wcY4YpSWPyYjwAAAABJRU5E
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='通过指标卡' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAEd0lEQVR4nO3X3WvWZRzH8c+9h7uJc5MelCzKiQPbVkYgGfZwEkKJhAcdREEHUR0IBm50
+      r/6MOoow6AmJIIhmUB60YtHU5qapQ+XOKO/NYLq1ubW5tl9H+RcEwv1+v46vC66TN9/rWyqK
+      oogE1XCrHyDdSgYgNAMQmgEIzQCEZgBCMwChGYDQDEBoBiA0AxCaAQjNAIRmAEIzAKEZgNAM
+      QGgGIDQDEJoBCM0AhGYAQjMAoRmA0AxAaAYgNAMQmgEIzQCEZgBCMwChGYDQDEBoBiA0AxCa
+      AQjNAIRmAEIzAKEZgNAMQGgGIDQDEJoBCM0AhGYAQjMAoRmA0AxAaAYgNAMQmgEIzQCEZgBC
+      MwChGYDQDEBoBiA0AxCaAQjNAIRmAEIzAKEZgNAMQGgGIDQDEJoBCM0AhGYAQjMAoRmA0AxA
+      aAYgNAMQmgEIzQCEZgBCMwChGYDQDEBoBiA0AxCaAQjNAIRmAEIzAKEZgNAMQGhNt/oB0v9l
+      ZOjbDA6PZcOW7Xlp3+5c+W08n37+Vdo3deaVF/fm0LvvZHY5WVlZyZ7nX053x0YngOpHz46n
+      crDvzdSOH83UcpH3D32U197oS9v1Czl2fiqvHuhNb+/BNCwvZfO9G5L4BVIdWZqbyuGPP0z5
+      /p7c0byYxdXWrLutMd3dXalWLyVJLo0N5s6uJ7K2uZTEAFRHWlrX59GdO7NQG8/vV+dTFEWS
+      ZLUo0tjYmCT5YmAwzz375M07BqC6MTM7ny1bO3N7a3PmF8tpKc1men4pI6Nn8vCD27K6eDXX
+      VtZlfbkhRVGkWq26BKt+nB0ZyqkLf6Tn8X3puqct+/e/nsMfvJfOR3Zn26b2LFy7nD1796RU
+      Slb/nsrA0eGUiv/mhAQyf7WWiYWyAYjNHUBo7gCqS4MDn+XHXy7lxkpT+vt788OXn+TkxVpu
+      FGvyVuVAyg2l/HrmhBNA9embodG83V/J0w/dle9HxvPdiQvpr1Sys6Oc4bO1JMmWnh0GoPq0
+      prSUoeMjOXn6XGZm5tL8z18Z/nk0p86ez/T09M1zLsGqS4tz0/npxGimL4+nrfuZPLa1LcdG
+      TufP6lju2/VCdnXdncQlWHVqYnIy7W1rM1a9ll3bOzIxeSXtrS05V1vKjgc25siRr5MYgOpU
+      ubkpcwvL6atUsqaplHJTQ64vFan096VcakhHx+YkfoEE5wQQmgEIzQCEZgBCMwChGYDQDEBo
+      BiA0AxCaAQjNAIRmAEIzAKEZgNAMQGgGIDQDEJoBCM0AhGYAQjMAoRmA0AxAaAYgNAMQmgEI
+      zQCEZgBCMwChGYDQDEBoBiA0AxCaAQjNAIRmAEIzAKEZgNAMQGgGIDQDEJoBCM0AhGYAQjMA
+      oRmA0AxAaAYgNAMQmgEIzQCEZgBCMwChGYDQDEBoBiA0AxCaAQjNAIRmAEIzAKEZgNAMQGgG
+      IDQDEJoBCM0AhGYAQjMAoRmA0AxAaAYgNAMQmgEIzQCEZgBCMwChGYDQDEBoBiA0AxCaAQjN
+      AIRmAEIzAKEZgND+BXzY4b35W6KwAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
